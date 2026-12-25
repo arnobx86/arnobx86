@@ -1,64 +1,42 @@
-<h1 align="center">Hey 👋What's Up?</h1>
+<p><img src="assets/khata.svg" width="100%" alt="Fahim Ahmed Arnob. I build the app that replaces this khata."></p>
 
-###
+Many small shops in Bangladesh keep their accounts in a red paper khata. I'm a developer and designer in Dhaka, and I'm building **Papyrus** to take over from it: record a sale once, and the stock, cash and customer balance update with it.
 
-<img align="left" height="200" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
+## Papyrus
 
-###
+<a href="https://github.com/arnobx86/papyrus-downloads"><img src="https://raw.githubusercontent.com/arnobx86/papyrus-downloads/main/images/pc-dashboard.jpg" width="74%" alt="The Papyrus dashboard on a Windows PC, showing today's cash, recent sales and low stock"></a>
+<a href="https://github.com/arnobx86/papyrus-downloads"><img src="https://raw.githubusercontent.com/arnobx86/papyrus-downloads/main/images/phone-home-bangla.jpg" width="22%" alt="The Papyrus home page in Bangla on an Android phone"></a>
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="60" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="60" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="60" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="60" alt="kotlin logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="60" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="60" alt="androidstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="60" alt="vscode logo"  />
-</div>
+Shop management for small businesses, on Android and Windows, in Bangla and English. It handles sales, purchases, stock, dues, expenses, invoices and reports, for shops with several outlets and employees.
 
-###
+**[Download Papyrus](https://github.com/arnobx86/papyrus-downloads/releases/latest)** or [see everything it does](https://github.com/arnobx86/papyrus-downloads#features). The [website](https://github.com/arnobx86/PapyrusWebsite) is built with Next.js and Supabase.
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/arnobelium" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.facebook.com/arnobx86" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Facebook&logo=facebook&label=&color=1877F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="facebook logo"  />
-  </a>
-  <a href="https://x.com/arnobx86" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo"  />
-  </a>
-  <a href="https://discord.com/users/bravyhunter" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="discord logo"  />
-  </a>
-  <a href="https://t.me/+8801861650350" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Telegram&logo=telegram&label=&color=2CA5E0&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="telegram logo"  />
-  </a>
+## Other things I've made
 
-###
+| Project | What it is | Built with |
+|:--|:--|:--|
+| [Smart Home Expense Manager](https://github.com/arnobx86/SmartHomeExpenseManager) | Desktop app for tracking household spending, with charts and CSV export | JavaFX, MySQL |
+| [Fracture YOLOv11](https://github.com/arnobx86/Fracture_YOLOv11) | Experiments in finding bone fractures in medical scans, with Grad-CAM heatmaps | Python, YOLO11 |
+| [Stock App](https://github.com/arnobx86/CodeAlpha_StockApp) | Stock trading simulator for the terminal, with a portfolio and trade history | Java |
+| [Hacker Typer](https://github.com/arnobx86/HackerTyper) | Types out code like a hacker in a movie | Java |
+| [Console To-Do List](https://github.com/arnobx86/ConsoleToDoList) | Terminal task manager that saves to a file | C++ |
+| [Valkrypt](https://github.com/arnobx86/Valkrypt) | Caesar cipher for text files, written to learn how encryption works | C++ |
 
-<a href="https://next.ossinsight.io/widgets/official/analyze-user-contribution-time-distribution?user_id=83518155&period=all_times" target="_blank" style="display: block" align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/analyze-user-contribution-time-distribution/thumbnail.png?user_id=83518155&period=all_times&image_size=auto&color_scheme=dark" width="721" height="auto">
-    <img alt="Contribution Time Distribution of @arnobx86" src="https://next.ossinsight.io/widgets/official/analyze-user-contribution-time-distribution/thumbnail.png?user_id=83518155&period=all_times&image_size=auto&color_scheme=light" width="721" height="auto">
-  </picture>
-</a>
+## Tools I use
 
-<!-- Made with [OSS Insight](https://ossinsight.io/) -->
-</div>
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="36" alt="TypeScript" title="TypeScript">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="36" alt="React" title="React">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="36" alt="Tailwind CSS" title="Tailwind CSS">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" height="36" alt="Supabase" title="Supabase">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="36" alt="Kotlin" title="Kotlin">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="36" alt="Java" title="Java">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="36" alt="Python" title="Python">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="36" alt="C++" title="C++">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="36" alt="C" title="C">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="36" alt="Android Studio" title="Android Studio">&nbsp;&nbsp;
+</p>
 
-###
+## Find me
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arnobx86/arnobx86/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arnobx86/arnobx86/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/arnobx86/arnobx86/output/pacman-contribution-graph.svg">
-</picture>
-
-###
+[Website](https://arnob.online) &nbsp; [LinkedIn](https://www.linkedin.com/in/arnobx64) &nbsp; [X](https://x.com/arnobx86) &nbsp; [Facebook](https://www.facebook.com/arnob.x86) &nbsp; [Instagram](https://www.instagram.com/arnob.x86) &nbsp; [ORCID](https://orcid.org/0009-0007-4744-189X)
