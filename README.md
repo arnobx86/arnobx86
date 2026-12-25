@@ -1,6 +1,6 @@
-<p><img src="assets/khata.svg" width="100%" alt="Fahim Ahmed Arnob. I build the app that replaces this khata."></p>
+<p><img src="assets/banner.svg" width="100%" alt="Fahim Ahmed Arnob. I build Papyrus and Membric."></p>
 
-Many small shops in Bangladesh keep their accounts in a red paper khata. I'm a developer and designer in Dhaka, and I'm building **Papyrus** to take over from it: record a sale once, and the stock, cash and customer balance update with it.
+I'm a developer and designer in Dhaka, building software for small businesses in Bangladesh. **Papyrus** runs the shop. **Membric** brings the customers back.
 
 ## Papyrus
 
@@ -9,7 +9,16 @@ Many small shops in Bangladesh keep their accounts in a red paper khata. I'm a d
 
 Shop management for small businesses, on Android and Windows, in Bangla and English. It handles sales, purchases, stock, dues, expenses, invoices and reports, for shops with several outlets and employees.
 
-**[Download Papyrus](https://github.com/arnobx86/papyrus-downloads/releases/latest)** or [see everything it does](https://github.com/arnobx86/papyrus-downloads#features). The [website](https://github.com/arnobx86/PapyrusWebsite) is built with Next.js and Supabase.
+**[Download Papyrus](https://github.com/arnobx86/papyrus-downloads/releases/latest)** or [see everything it does](https://github.com/arnobx86/papyrus-downloads#features).
+
+## Membric
+
+<a href="https://membric.app"><img src="assets/membric-dashboard.jpg" width="74%" alt="The Membric dashboard for a tea shop, showing members, stamps given and rewards redeemed"></a>
+<a href="https://membric.app"><img src="assets/membric-card.jpg" width="22%" alt="A customer's Membric stamp card with 7 of 10 stamps towards a free dudh cha"></a>
+
+Digital loyalty cards for shops, in Google Wallet. Customers scan a QR code to get the card, with no app to install. Staff scan it at checkout, and the stamps, points or cashback update on the customer's phone.
+
+**[Visit membric.app](https://membric.app)** or [try the demo](https://membric.app/try-demo/).
 
 ## Other things I've made
 
@@ -28,6 +37,8 @@ Shop management for small businesses, on Android and Windows, in Bangla and Engl
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="36" alt="TypeScript" title="TypeScript">&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="36" alt="React" title="React">&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="36" alt="Tailwind CSS" title="Tailwind CSS">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="36" alt="Node.js" title="Node.js">&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="36" alt="PostgreSQL" title="PostgreSQL">&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" height="36" alt="Supabase" title="Supabase">&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="36" alt="Kotlin" title="Kotlin">&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="36" alt="Java" title="Java">&nbsp;&nbsp;
