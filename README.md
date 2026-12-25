@@ -50,4 +50,4 @@ Digital loyalty cards for shops, in Google Wallet. Customers scan a QR code to g
 
 ## Find me
 
-[Website](https://arnob.online) &nbsp; [LinkedIn](https://www.linkedin.com/in/arnobx64) &nbsp; [X](https://x.com/arnobx86) &nbsp; [Facebook](https://www.facebook.com/arnob.x86) &nbsp; [Instagram](https://www.instagram.com/arnob.x86) &nbsp; [ORCID](https://orcid.org/0009-0007-4744-189X)
+[Website](https://arnob.online) &nbsp; [LinkedIn](https://www.linkedin.com/in/arnobx64) &nbsp; [X](https://x.com/arnobx86) &nbsp; [Facebook](https://www.facebook.com/arnobx86) &nbsp; [Instagram](https://www.instagram.com/arnobx86) &nbsp; [ORCID](https://orcid.org/0009-0007-4744-189X)
